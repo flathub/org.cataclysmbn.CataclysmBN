@@ -40,6 +40,10 @@ modules:
         - --install-prefix=/app
         - -DTESTS=OFF
         - -DJSON_FORMAT=OFF
+        # Post-build doc generation runs the game binary, which needs /app/share/cataclysm-bn
+        # to exist; it only does after install, so the build would abort. Docs are dev-only
+        # and git-ignored, nothing in the package consumes them.
+        - -DLUA_DOCS_ON_BUILD=OFF
         # We build shadercross before the game already, and if that doesn't work then better to fail slightly faster.
         - -DBUILD_SHADERCROSS=OFF
     post-install:
