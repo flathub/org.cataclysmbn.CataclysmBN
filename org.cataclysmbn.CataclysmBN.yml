@@ -48,17 +48,14 @@ modules:
       - install -Dm644 ../${FLATPAK_ID}.metainfo.xml -t /app/share/metainfo/
     sources:
       - type: git
-        url: https://github.com/cataclysmbnteam/Cataclysm-BN.git
-        commit: e7b497637d452928ef1a9a77f175c5fd9c3fa75e
-      # https://github.com/cataclysmbn/Cataclysm-BN/issues/10582
-      - type: patch
-        path: normal-roll-zero-stddev.patch
+        url: https://github.com/cataclysmbn/Cataclysm-BN.git
+        commit: 5bee3200b3d6c2bc4abf42a4238ed1eae61e09c4
       - type: file
-        url: https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/cc9c172dda68abf607087f39b2c0a9234ad1cc40/data/XDG/org.cataclysmbn.CataclysmBN.metainfo.xml
-        sha256: 6fbaef343870231d7df3512c60c0542036b9de66c0f2f7509c726ddd394c9666
+        url: https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/4a6e104ec3e996a904359c4130e9ae290cfcac2d/data/XDG/org.cataclysmbn.CataclysmBN.metainfo.xml
+        sha256: f0383f620714f7da505f69110fb34e8e40cb246e954719c0f21b4e8b212b6e79
       - type: file
-        url: https://raw.githubusercontent.com/cataclysmbnteam/Cataclysm-BN/cb3a3769dc76a3cfd730c190a068f329fc8de2e9/data/XDG/org.cataclysmbn.CataclysmBN.desktop
+        url: https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/5bee3200b3d6c2bc4abf42a4238ed1eae61e09c4/data/XDG/org.cataclysmbn.CataclysmBN.desktop
         sha256: ff39b55f5b3d11825a9d725da247f90399651f4f0ba9a11c3bdf3e630dd2c150
       - type: file
-        url: https://raw.githubusercontent.com/cataclysmbnteam/Cataclysm-BN/cb3a3769dc76a3cfd730c190a068f329fc8de2e9/data/XDG/org.cataclysmbn.CataclysmBN.svg
+        url: https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/5bee3200b3d6c2bc4abf42a4238ed1eae61e09c4/data/XDG/org.cataclysmbn.CataclysmBN.svg
         sha256: edf787d97c3f01f114d417879f1f5659df2057272822465c7f2265970a6de961
